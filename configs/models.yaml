@@ -1,0 +1,14 @@
+# Model configuration for NLP and LLM components
+llm_provider: "dummy"
+llm_model_name: "gpt-4o-mini"
+llm_endpoint: "http://localhost:8000/v1/chat/completions"
+nlp_enabled: true
+nlp_ner_model_name: "en_core_web_sm"
+use_coref: false
+
+# Binary classifier training settings
+enable_training: true
+classifier_model_path: "models/binary_classifier.pkl"
+classifier_type: "logistic_regression"
+test_size: 0.2
+random_state: 42

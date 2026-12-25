@@ -1,0 +1,21 @@
+story_id,prediction,reason
+007,1,ML-based prediction using heuristic-derived features.
+005,1,ML-based prediction using heuristic-derived features.
+011,1,ML-based prediction using heuristic-derived features.
+001,1,ML-based prediction using heuristic-derived features.
+013,1,ML-based prediction using heuristic-derived features.
+018,0,Detected: impossible event
+015,1,ML-based prediction using heuristic-derived features.
+002,0,"Detected: timeline conflict, achievement mismatch"
+003,1,ML-based prediction using heuristic-derived features.
+020,0,"Detected: achievement mismatch, impossible event"
+010,0,"Detected: achievement mismatch, impossible event"
+016,0,Detected: achievement mismatch
+009,1,ML-based prediction using heuristic-derived features.
+019,0,"Detected: career mismatch, achievement mismatch"
+017,1,ML-based prediction using heuristic-derived features.
+014,0,"Detected: achievement mismatch, impossible event"
+004,0,ML-based prediction using heuristic-derived features.
+008,0,Detected: achievement mismatch
+012,1,ML-based prediction using heuristic-derived features.
+006,0,Detected: impossible event

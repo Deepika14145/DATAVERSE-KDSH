@@ -1,0 +1,11 @@
+# Path configuration for data directories and output files
+raw_data_dir: "data/raw"
+json_filename: "stories.json"
+processed_data_dir: "data/processed"
+metadata_dir: "data/metadata"
+results_path: "results/results.csv"
+labels_path: "data/raw/stories.json"
+experiments_dir: "experiments"
+logs_dir: "experiments/logs"
+max_stories: 20
+max_claims_per_story: 3
