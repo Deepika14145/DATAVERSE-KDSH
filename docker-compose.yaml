@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  novelnlp:
+    # Build the image from local Dockerfile
+    build: .
+    # Mount the current project directory so host edits are visible in container
+    volumes:
+      - .:/app
+    # Set working directory
+    working_dir: /app
+    # Default command (can be overridden)
+    command: python -m src.run_inference
+    # Keep container running for interactive use if needed
+    stdin_open: true
+    tty: true
+
+# Usage examples:
+# Run dev pipeline: docker compose run --rm novelnlp python -m src.run_inference
+# Create submission ZIP: docker compose run --rm novelnlp python -m tools.create_submission
+# Interactive shell: docker compose run --rm novelnlp bash
